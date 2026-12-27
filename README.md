@@ -63,7 +63,7 @@ Finds the faces in a photo and matches them to known people. If a match is too w
 |---|---|
 | [Data leakage in medical data](https://github.com/arya20072004/data-leakage-medical) | Tests whether scores look better when one patient's ECGs land in both training and test data. On this dataset, I couldn't measure a difference |
 | [Parkinson's MRI analysis](https://github.com/arya20072004/mri_quality_pattern_parkinson) | Checks the quality of a brain scan, then looks for patterns linked to Parkinson's. A study project, not a medical tool |
-| [FPS game analytics](https://github.com/arya20072004/fps_game_analysis) | Dashboards and winner prediction from the match statistics of 277 players. A two-person project |
+| [FPS game analytics](https://github.com/arya20072004/fps_game_analysis) | Dashboards and winner prediction from the match statistics of 277 players. A four-person project |
 | [Resume ranker](https://github.com/arya20072004/resume-analyzer) | Scores resumes against a job description with TF-IDF |
 
 Coursework: [C](https://github.com/arya20072004/C-PROGRAMMING), [C++](https://github.com/arya20072004/Cpp-Programming), [Java](https://github.com/arya20072004/Java-Programming), [algorithms](https://github.com/arya20072004/Data-Analysis-of-Algorithm) and [data engineering](https://github.com/arya20072004/Data-Engineering-Concepts)

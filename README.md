@@ -61,7 +61,6 @@ Finds the faces in a photo and matches them to known people. If a match is too w
 
 | Project | What it is |
 |---|---|
-| [BloodLink](https://github.com/arya20072004/bloodlink-mern) | Turns a hospital's plain-text request into a list of nearby, compatible blood donors (MongoDB, Express, React, Node.js) |
 | [Data leakage in medical data](https://github.com/arya20072004/data-leakage-medical) | Shows how scores look better than they are when one patient's ECGs land in both training and test data |
 | [Parkinson's MRI analysis](https://github.com/arya20072004/mri_quality_pattern_parkinson) | Checks the quality of a brain scan, then looks for patterns linked to Parkinson's. A study project, not a medical tool |
 | [FPS game analytics](https://github.com/arya20072004/fps_game_analysis) | Dashboards and winner prediction from the match statistics of 277 players. A two-person project |

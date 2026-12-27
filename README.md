@@ -132,8 +132,6 @@ The broader work around this project includes experimentation with:
 
 ### 💰 Prospero Personal Financial Services
 
-**Projects:** [`prospero-website`](https://github.com/arya20072004/prospero-website) • [`prospero-finance-hub`](https://github.com/arya20072004/prospero-finance-hub)
-
 Freelance development work for a personal financial services business.
 
 The work has involved designing and engineering a modern financial-services web presence and the supporting product ecosystem, with emphasis on:
@@ -187,7 +185,6 @@ Other agriculture-focused work includes:
 - [`ai-powered-crop-monitoring`](https://github.com/arya20072004/ai-powered-crop-monitoring)
 - [`crop_prediction`](https://github.com/arya20072004/crop_prediction)
 - [`Agriculture-Product-Management-System`](https://github.com/arya20072004/Agriculture-Product-Management-System)
-- [`farmer-llm`](https://github.com/arya20072004/farmer-llm)
 
 These projects explore agricultural prediction, monitoring, management systems and AI-assisted interfaces.
 
@@ -200,11 +197,6 @@ I also build complete web applications rather than treating the frontend as an a
 Selected work includes:
 
 - [`portfolio-website`](https://github.com/arya20072004/portfolio-website)
-- [`prospero-website`](https://github.com/arya20072004/prospero-website)
-- [`prospero-website-react`](https://github.com/arya20072004/prospero-website-react)
-- [`cbh-website-react`](https://github.com/arya20072004/cbh-website-react)
-- [`ih-website`](https://github.com/arya20072004/ih-website)
-- [`innovation-expo`](https://github.com/arya20072004/innovation-expo)
 
 My web work increasingly focuses on **component architecture, responsive design, UX systems, maintainability, and production polish** rather than simply making pages render.
 
